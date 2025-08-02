@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-gray-100 min-h-screen flex flex-col items-center">
+    <h1 class="bg text-3xl font-bold mb-6">Todo List App</h1>
+    <!-- Filter Button -->
+    <div class="gap-2">
+      <button
+        id="filter-all"
+        class="bg-blue-600 text-cyan-50 px-4 py-2 rounded-2xl"
+      >
+        All
+      </button>
+      <button
+        id="filter-active"
+        class="bg-gray-300 text-black px-4 py-2 rounded-2xl"
+      >
+        Active
+      </button>
+      <button
+        id="filter-Complete"
+        class="bg-gray-300 text-black px-4 py-2 rounded-2xl"
+      >
+        Complite
+      </button>
+    </div>
+    <!-- Filter Button -->
+
+    <!-- Todo Form -->
+    <form id="todo-form" class="flex justify-center w-full max-w-md mt-3">
+      <input
+        type="text"
+        name="input"
+        placeholder="Add new TO-Do"
+        class="flex justify-center border-2 border-gray-400 p-2 rounded-2xl"
+      />
+
+      <button
+        type="submit"
+        class="bg-green-500 px-4 ml-2 rounded-2xl hover:bg-green-700"
+      >
+        Add Todo
+      </button>
+    </form>
+    <!-- Todo Form -->
+
+    <!-- todo List -->
+    <div id="todo-list">
+      <ul class="w-full max-w-md space-y-2 text-left mt-3"></ul>
+    </div>
+    <!-- todo List -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
